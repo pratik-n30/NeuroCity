@@ -1,0 +1,12 @@
+# Core RL Libraries
+ray[rllib]==2.9.0      # The boss. We let it decide the dependencies.
+gymnasium==0.28.1      # Downgraded to match Ray 2.9.0 requirements
+torch==2.1.0           # PyTorch
+
+# Math & Utils
+numpy<2.0.0            # Ray sometimes hates Numpy 2.0+, so we cap it under 2.
+matplotlib             # Visualization
+
+# API (Future Phase)
+fastapi
+uvicorn
